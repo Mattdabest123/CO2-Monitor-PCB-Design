@@ -2,9 +2,48 @@
 
 A USB-powered monitor that measures CO2, temperature, and humidity in the air. It shows the air quality with green, yellow, and red status lights.
 
+# Skills I'm Building
+
+**Hardware**
+- Reading datasheets and choosing parts
+- Breadboard prototyping and troubleshooting
+- Circuit and PCB design in KiCad
+- Through-hole soldering
+
+**Software**
+- Programming an ESP32 microcontroller in Arduino C++
+- Reading sensor data over I2C
+- Running a web server on the ESP32
+- Sending data to an online dashboard and phone alerts over Wi-Fi
+
+**Web Design**
+- Designing a clear, mobile-friendly page for live sensor data
+- Building the page with HTML, CSS and JavaScript
+- Showing air quality at a glance with colors and charts
+- Updating readings live without refreshing the page
+
+**Tools**
+- Git and GitHub for version control
+- VS Code and Claude Code for AI-assisted development
+- Writing technical documentation in Markdown
+
 # Why I built this 
 
 I wanted to build something useful for my room. It gets stuffy when I keep the door closed, and I can't tell how bad the air is. This monitor shows me when to open a window. I also wanted to learn how to take a project from a breadboard to a finished PCB.
+
+# Project Features
+- **Real CO2 sensing:** uses an SCD41 sensor that measures CO2 directly instead of estimating it
+- **Temperature and humidity:** read by the same sensor
+- **Traffic light display:** green below 1000 ppm, yellow from 1000 ppm, red from 1400 ppm
+- **Automatic scanning:** takes readings whenever it's plugged in
+- **CHECK button:** shows the latest reading on demand
+- **USB-C powered:** no battery to charge
+
+# Planned
+
+- **Built-in website:** hosted on the ESP32, showing live readings to any device on my home Wi-Fi (built with VS Code and Claude Code)
+- **Remote access:** readings sent to an online dashboard I can check from anywhere
+- **Phone notifications:** an alert when CO2 gets too high
 
 # How it works	
 
