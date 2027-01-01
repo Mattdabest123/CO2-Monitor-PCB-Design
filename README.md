@@ -84,8 +84,7 @@ Designed and built by Matthew Effendy
 - **Claude** (Anthropic): helped with part research, the wiring diagram, the breadboard test code and drafting this README
 - **Claude Code:** will be used in VS Code to help build the ESP32 website
 
-**Reference design**
-- The [CO2-Monitor-PCB](https://github.com/Mattdabest123/CO2-Monitor-PCB) KiCad files were generated with Claude and are used as a reference for this project
+
 
 **Hardware and tools**
 - Sensirion SCD41 CO2 sensor
