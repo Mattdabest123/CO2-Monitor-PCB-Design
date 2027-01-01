@@ -16,12 +16,15 @@ I wanted to build something useful for my room. It gets stuffy when I keep the d
    - Red: 1400 ppm or higher
 4. Pressing the CHECK button repeats the latest reading.
 
-#
+# Parts List
 
 1. SCD41 - Measures CO2, temperature, and humidity 
 2. XIAO ESP32-C3 - Reads the sensor and controls LED Diodes
 3. 3 LEDS - Shows Air quality
 4. Push Button - Repeats Latest Readings
+
+# Breadboard Diagram
+![Breadboard wiring diagram](images/breadboard-wiring.png)
 
 
 # Design Choices
