@@ -78,6 +78,17 @@ I chose the SCD41 because it measures real CO2 instead of estimating it. I used 
 [ ] Fully Working PCB Version 
 
 # Credits
+Designed and built by Matthew Effendy
 
-I did use Claude to navigate through Github and also help me with the code
+**AI assistance**
+- **Claude** (Anthropic): helped with part research, the wiring diagram, the breadboard test code and drafting this README
+- **Claude Code:** will be used in VS Code to help build the ESP32 website
+
+**Reference design**
+- The [CO2-Monitor-PCB](https://github.com/Mattdabest123/CO2-Monitor-PCB) KiCad files were generated with Claude and are used as a reference for this project
+
+**Hardware and tools**
+- Sensirion SCD41 CO2 sensor
+- Seeed Studio XIAO ESP32-C3
+- KiCad and Arduino IDE
 
