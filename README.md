@@ -7,7 +7,7 @@ A USB-powered monitor that measures CO2, temperature, and humidity in the air. I
 **Hardware**
 - Reading datasheets and choosing parts
 - Breadboard prototyping and troubleshooting
-- Circuit and PCB design in ALtrium
+- Circuit and PCB design in Altrium
 - Through-hole soldering
 
 **Software**
