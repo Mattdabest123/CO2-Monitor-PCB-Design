@@ -1,1 +1,41 @@
-# CO2-Monitor-PCB-Design
+## CO2-Monitor-PCB-Design
+
+A USB-powered monitor that measures CO2, temperature, and humidity in the air. It shows the air quality with green, yellow, and red status lights.
+
+# Why I built this 
+
+I wanted to build something useful for my room. It gets stuffy when I keep the door closed, and I can't tell how bad the air is. This monitor shows me when to open a window. I also wanted to learn how to take a project from a breadboard to a finished PCB.
+
+# How it works	
+
+1. An SCD41 sensor measures the CO2 in the air.
+2. A XIAO ESP32-C3 microcontroller reads the sensor over I2C.
+3. A light shows the result:
+   - Green: below 1000 ppm
+   - Yellow: 1000 to 1399 ppm
+   - Red: 1400 ppm or higher
+4. Pressing the CHECK button repeats the latest reading.
+
+#
+
+1. SCD41 - Measures CO2, temperature, and humidity 
+2. XIAO ESP32-C3 - Reads the sensor and controls LED Diodes
+3. 3 LEDS - Shows Air quality
+4. Push Button - Repeats Latest Readings
+
+
+# Design Choices
+
+I chose the SCD41 because it measures real CO2 instead of estimating it. I used a module instead of the bare sensor because I can solder it with a regular iron. The first version of the setup is on a breadboard to test how the circuit should look like and if the connections between electronics is correct. The final version would be on a custom PCB that would be designed on Altrium. 
+
+# Status
+[X] Designed and Picked out electronics for the project
+[X] Ordered parts
+[ ] Fully Working Breadboard Version 
+[ ] Design PCB
+[ ] Fully Working PCB Version 
+
+# Credits
+
+I did use Claude to navigate through Github and also help me with the code
+
