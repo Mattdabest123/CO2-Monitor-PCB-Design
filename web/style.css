@@ -84,6 +84,40 @@ main {
   stroke: #b8c4be;
   stroke-dasharray: 6 6;
 }
+#heatmap {
+  display: grid;
+  grid-template-columns: 40px repeat(24, minmax(0, 1fr));
+  gap: 3px;
+  align-items: center;
+}
+
+.day {
+  font-size: 13px;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+}
+.hour {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
 
 @media (max-width: 600px) {
   #current {
