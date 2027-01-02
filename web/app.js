@@ -98,6 +98,17 @@ function heatColor(value) {
   return "#cf4a3c";
 }
 
+// draw the hour labels
+heatmap.append(document.createElement("span"));   // empty corner
+for (let hour = 0; hour < 24; hour++) {
+  const label = document.createElement("span");
+  label.className = "hour";
+  if (hour % 6 === 0) {
+    label.textContent = hour + ":00";
+  }
+  heatmap.append(label);
+}
+
 // draw 7 rows of 24 boxes
 for (const day of days) {
   const label = document.createElement("span");

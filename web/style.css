@@ -99,6 +99,26 @@ main {
   aspect-ratio: 1;
   border-radius: 4px;
 }
+.hour {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 13px;
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+
 @media (max-width: 600px) {
   #current {
     flex-direction: column;
