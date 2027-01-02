@@ -21,10 +21,10 @@ main {
 
 #current {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  gap: 32px;
   background: #e3f3ea;
-  transition: background-color 1s;
+  transition: background-color 1.2s;
 }
 
 .number {
@@ -46,6 +46,7 @@ main {
 .ring {
   width: 180px;
   transform: rotate(-90deg);
+  flex-shrink: 0;
 }
 
 .ring circle {
@@ -82,4 +83,20 @@ main {
 .limit {
   stroke: #b8c4be;
   stroke-dasharray: 6 6;
+}
+
+@media (max-width: 600px) {
+  #current {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .details {
+    margin-left: 0;
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-auto-flow: column;
+    column-gap: 40px;
+  }
 }
