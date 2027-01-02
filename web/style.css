@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f1f4f2;
+  color: #1c2622;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border: 1px solid #dce3df;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+#current {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e3f3ea;
+  transition: background-color 1s;
+}
+
+.number {
+  font-size: 24px;
+  margin: 0;
+}
+
+#ppm {
+  font-size: 72px;
+  font-weight: 700;
+}
+
+.value {
+  font-size: 30px;
+  font-weight: 100;
+  margin-top: 0;
+}
+
+.ring {
+  width: 180px;
+  transform: rotate(-90deg);
+}
+
+.ring circle {
+  fill: none;
+  stroke-width: 14;
+}
+
+.track {
+  stroke: #cfdcd5;
+}
+
+#ring-fill {
+  stroke: #2e9e6b;
+  stroke-linecap: round;
+  stroke-dasharray: 30 100;
+  transition: stroke 1s, stroke-dasharray 1s;
+}
+
+.details {
+  margin-left: auto;
+}
+
+
+#graph {
+  width: 100%;
+}
+
+#graph-line {
+  fill: none;
+  stroke: #2e9e6b;
+  stroke-width: 3;
+}
+
+.limit {
+  stroke: #b8c4be;
+  stroke-dasharray: 6 6;
+}
